@@ -1,0 +1,115 @@
+﻿  Ball.cpp
+  Brick.cpp
+  Button.cpp
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\Button.cpp(8,18): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\Button.cpp(9,19): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\Button.cpp(10,34): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\Button.cpp(10,29): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\Button.cpp(10,24): warning C4305: 'argument': truncation from 'double' to 'float'
+  Collision2D.cpp
+  DirectX.cpp
+  Font.cpp
+  MyProject.cpp
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(98,68): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(98,48): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(98,79): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(101,72): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(101,52): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(101,84): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(104,75): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(104,54): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(104,163): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(104,144): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(104,87): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(111,75): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(111,55): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(111,107): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(111,102): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(111,97): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(111,86): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(112,74): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(112,54): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(112,106): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(112,101): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(112,96): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(112,85): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(229,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(229,45): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(230,64): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(230,44): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(412,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(412,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(413,106): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(413,46): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(414,103): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(414,45): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(421,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(421,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(423,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(423,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(424,106): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(424,46): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(425,103): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(425,45): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(432,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(432,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(434,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(434,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(435,106): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(435,46): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(436,103): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(436,45): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(443,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(443,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(445,55): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(445,34): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(446,106): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(446,46): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(447,103): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(447,45): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(722,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(724,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(727,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(732,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(764,136): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(764,116): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(764,61): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(792,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(794,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(797,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(802,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(836,136): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(836,116): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(836,61): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(864,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(866,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(869,18): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(874,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(910,139): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(910,120): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(910,63): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(912,140): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(912,120): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(912,63): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(915,139): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(915,119): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(915,62): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(918,137): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(918,117): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\MyProject.cpp(918,62): warning C4305: 'argument': truncation from 'double' to 'float'
+  Paddle.cpp
+  Sprite.cpp
+  TextureType.cpp
+  Timer.cpp
+  Generating Code...
+C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Win32GraphicsProject\Paddle.cpp(46): warning C4715: 'Paddle::GetDirectionSpeed': not all control paths return a value
+DirectXTK.lib(CommonStates.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(CommonStates.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(DDSTextureLoader.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(DDSTextureLoader.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(BinaryReader.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(BinaryReader.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(pch.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(pch.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(SimpleMath.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(SimpleMath.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(SpriteBatch.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(SpriteBatch.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(SpriteFont.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(SpriteFont.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(VertexTypes.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(VertexTypes.obj)' or at ''; linking object as if no debug info
+DirectXTK.lib(WICTextureLoader.obj) : warning LNK4099: PDB '' was not found with 'DirectXTK.lib(WICTextureLoader.obj)' or at ''; linking object as if no debug info
+  Win32GraphicsProject.vcxproj -> C:\Users\Matthew\OneDrive\Documents\GitHub\breakout\Breakout Brick Breaker\Debug\Win32GraphicsProject.exe

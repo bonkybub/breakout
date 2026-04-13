@@ -1,0 +1,252 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Sprite.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Sprite.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Button.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Sprite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Sprite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\MyProject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\MyProject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\MyProject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\MyProject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Button.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Button.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Brick.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Brick.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Ball.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Ball.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Ball.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Ball.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Paddle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Paddle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Paddle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Paddle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Collision2D.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Collision2D.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Collision2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3165B117-F499-454D-A6B7-CA138F0C57E3}|Win32GraphicsProject\\Win32GraphicsProject.vcxproj|solutionrelative:Win32GraphicsProject\\Collision2D.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Button.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Button.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Button.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Button.h",
+              "RelativeToolTip": "Win32GraphicsProject\\Button.h",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAAC4AAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Button.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Button.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Button.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Button.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\Button.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Brick.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Brick.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Brick.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Brick.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\Brick.cpp",
+              "ViewState": "AQIAAIEAAAAAAAAAAAAAAI4AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Brick.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Brick.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Brick.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Brick.h",
+              "RelativeToolTip": "Win32GraphicsProject\\Brick.h",
+              "ViewState": "AQIAADYAAAAAAAAAAAAAAEsAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Paddle.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Paddle.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Paddle.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Paddle.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\Paddle.cpp",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADMAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Paddle.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Paddle.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Paddle.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Paddle.h",
+              "RelativeToolTip": "Win32GraphicsProject\\Paddle.h",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAD8AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ball.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Ball.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Ball.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Ball.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\Ball.cpp",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACYAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Ball.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Ball.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Ball.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Ball.h",
+              "RelativeToolTip": "Win32GraphicsProject\\Ball.h",
+              "ViewState": "AQIAABsAAAAAAAAAAAAAACwAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sprite.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Sprite.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Sprite.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Sprite.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\Sprite.cpp",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAkwD8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Sprite.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Sprite.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Sprite.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Sprite.h",
+              "RelativeToolTip": "Win32GraphicsProject\\Sprite.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Collision2D.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Collision2D.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Collision2D.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Collision2D.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\Collision2D.cpp",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAAEEAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Collision2D.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Collision2D.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\Collision2D.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\Collision2D.h",
+              "RelativeToolTip": "Win32GraphicsProject\\Collision2D.h",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAAAFcAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyProject.cpp",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\MyProject.cpp",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\MyProject.cpp",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\MyProject.cpp",
+              "RelativeToolTip": "Win32GraphicsProject\\MyProject.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-11T20:23:56.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyProject.h",
+              "DocumentMoniker": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\MyProject.h",
+              "RelativeDocumentMoniker": "Win32GraphicsProject\\MyProject.h",
+              "ToolTip": "C:\\Users\\mshotunde1\\Downloads\\Matthew Shotunde - Term Assignment Rough\\TAStartPoint\\Win32GraphicsProject\\MyProject.h",
+              "RelativeToolTip": "Win32GraphicsProject\\MyProject.h",
+              "ViewState": "AQIAADkAAAAAAAAAAAAAAEcAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-03-11T20:23:56.932Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
